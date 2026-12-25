@@ -39,7 +39,7 @@ This project uses `pywin32` and Windows-specific APIs, so it does not run native
 Clone the repository and enter the project directory:
 
 ```powershell
-git clone <your-repository-url>
+git clone https://github.com/wahyuazkakurnia/Hand-Gesture-Movement.git
 cd HGM
 ```
 
@@ -100,7 +100,6 @@ HGM/
 
 - Close other applications that may be using the webcam.
 - Check Windows camera privacy settings.
-- Run `python test.py` to confirm the camera dimensions and frame rate.
 - Confirm that OpenCV can access the correct camera index.
 
 ### Mouse movement is unstable
